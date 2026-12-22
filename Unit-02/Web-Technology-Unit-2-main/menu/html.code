@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu</title>
+</head>
+<body>
+    <h1>Hotel Mine</h1>
+    <h4>Menu</h4>
+    <ul>
+        <li>
+            Indian
+            <ol>
+                <li>Starters
+                    <ul>
+                        <li>Panneer Tikka</li>
+                        <li>Chilli Panner</li>
+                        <li>Golgappe</li>
+                    </ul>
+                </li>
+                <li>
+                    Main Course
+                    <ul>
+                        <li>Panner Masala</li>
+                        <li>Rajama Chawal</li>
+                        <li>Fried Rice</li>
+                    </ul>
+                </li>
+                <li>
+                    Deserts
+                    <ul>
+                        <li>Rasgula</li>
+                        <li>Gulab Jamun</li>
+                        <li>Rasmalae</li>
+                    </ul>
+                </li>
+            </ol>
+            <li>
+                Italian
+            </li>
+        </li>
+    </ul>
+</body>
+</html>
