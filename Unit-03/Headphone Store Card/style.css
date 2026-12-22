@@ -1,0 +1,41 @@
+body {
+    background-color: #3a3a3a;
+}
+.card {
+    height: 430px;
+    width: 300px;
+    background-color: grey;
+    margin: 60px auto;
+    border: 3px solid #71f75f;
+    border-radius: 10px;
+    text-align: center;
+}
+.wrapper {
+    height: 180px;
+    width: 220px;
+    background-color: #e7ebe6;
+    margin: 25px auto;
+    border-radius: 10px;
+}
+img {
+    height: 150px;
+    width: 190px;
+    margin-top: 15px;
+    object-fit: contain;
+}
+h1 {
+    font-size: 23px;
+}
+h2 {
+    color: #183b12;
+}
+button {
+    height: 40px;
+    width: 120px;
+    background-color: lightgrey;
+    border: 2px solid #71f75f;
+    border-radius: 5px;
+}
+p {
+    font-size: 14px;
+}
