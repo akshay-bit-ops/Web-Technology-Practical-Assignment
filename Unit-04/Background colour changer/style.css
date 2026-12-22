@@ -1,0 +1,25 @@
+body {
+    background-color: lightgrey;
+}
+.card {
+    height: 250px;
+    width: 350px;
+    background-color: grey;
+    margin: 150px auto;
+    border: 3px solid black;
+    border-radius: 10px;
+    text-align: center;
+}
+button {
+    height: 40px;
+    width: 100px;
+    margin: 8px;
+    border: 2px solid black;
+    border-radius: 5px;
+}
+h1 {
+    font-size: 23px;
+}
+p {
+    color: white;
+}

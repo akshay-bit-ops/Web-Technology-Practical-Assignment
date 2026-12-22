@@ -1,0 +1,35 @@
+body {
+    background-color: #3a3a3a;
+}
+.calculator {
+    height: 430px;
+    width: 320px;
+    background-color: grey;
+    margin: 50px auto;
+    border: 3px solid #71f75f;
+    border-radius: 10px;
+    text-align: center;
+}
+input {
+    height: 30px;
+    width: 230px;
+    margin: 8px;
+    padding: 5px;
+}
+button {
+    height: 35px;
+    width: 120px;
+    margin: 5px;
+    background-color: lightgrey;
+    border: 2px solid #71f75f;
+    border-radius: 5px;
+}
+h1 {
+    font-size: 25px;
+}
+h2 {
+    color: white;
+}
+p {
+    color: white;
+}
