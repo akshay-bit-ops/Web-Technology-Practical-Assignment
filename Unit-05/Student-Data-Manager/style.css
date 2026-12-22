@@ -1,0 +1,32 @@
+body {
+    background-color: #3a3a3a;
+}
+.card {
+    width: 350px;
+    min-height: 400px;
+    background-color: grey;
+    margin: 50px auto;
+    border: 3px solid #71f75f;
+    border-radius: 10px;
+    text-align: center;
+    padding: 15px;
+}
+input {
+    height: 30px;
+    width: 250px;
+    margin: 8px;
+}
+button {
+    height: 40px;
+    width: 150px;
+    margin: 10px;
+    background-color: lightgrey;
+    border: 2px solid #71f75f;
+    border-radius: 5px;
+}
+h1, h2 {
+    color: white;
+}
+p {
+    color: white;
+}
